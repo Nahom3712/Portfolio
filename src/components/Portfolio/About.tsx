@@ -4,9 +4,9 @@ import {
   VerticalTimelineElement,
 } from "react-vertical-timeline-component";
 import "react-vertical-timeline-component/style.min.css";
-import Image from "/Users/nahif/Downloads/GameDevelopment.png";
-import Image2 from "/Users/nahif/Downloads/15-Facts-About-Coding-Every-Kid-Should-Know.png";
-import Image3 from "/Users/nahif/Downloads/10-Most-Popular-Types-of-Websites.webp";
+import Image from "../../assets/GameDevelopment.png";
+import Image2 from "../../assets/15-Facts-About-Coding-Every-Kid-Should-Know.png";
+import Image3 from "../../assets/10-Most-Popular-Types-of-Websites.webp";
 import {
   FaJs,
   FaPython,
