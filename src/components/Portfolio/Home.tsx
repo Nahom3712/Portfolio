@@ -1,5 +1,5 @@
 import { useRef} from "react";
-import Image from "../../assets/33922865898_0b96c2a744_z.jpg";
+import Image from "../../assets/PHDE0046.jpg";
 import { motion, useInView } from "framer-motion";
 
 const Home = () => {

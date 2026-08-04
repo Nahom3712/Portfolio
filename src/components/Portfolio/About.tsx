@@ -10,6 +10,7 @@ import Image3 from "../../assets/10-Most-Popular-Types-of-Websites.webp";
 import {
   FaJs,
   FaPython,
+  FaNodeJs,
   FaReact,
   FaUnity,
   FaHtml5,
@@ -198,7 +199,7 @@ const About = () => {
             fontSize: "17px",
           }}
           contentArrowStyle={{ borderRight: "10px solid  beige" }}
-          date="2024 - current"
+          date="2024 - 2025"
           iconStyle={{
             background: "rgb(107, 35, 143)",
             color: "rgba(255, 255, 255, 0.7)",
@@ -210,8 +211,48 @@ const About = () => {
           <h4 className="vertical-timeline-element-subtitle mt-2">Freshman</h4>
           <ul className="mt-3">
             <li>
-              Learned React <FaReact fontSize={"22px"}></FaReact>, ThreeJS, and
-              currently learning laravel
+              Earned a Presidential Scholarship at AAU 
+            </li>
+
+            <li>
+              Learned React <FaReact fontSize={"22px"}></FaReact>, and
+              currently experimenting with Javascript.
+            </li>
+
+           <li>
+              Cumulative GPA: 3.91.
+            </li>
+          </ul>
+        </VerticalTimelineElement>
+        <VerticalTimelineElement
+          contentStyle={{
+            background: "rgb(28, 28, 28)",
+            color: "aliceblue",
+            fontFamily: "Times new Roman",
+            fontSize: "17px",
+          }}
+          contentArrowStyle={{ borderRight: "10px solid  beige" }}
+          date="2025 - current"
+          iconStyle={{
+            background: "rgb(107, 35, 143)",
+            color: "rgba(255, 255, 255, 0.7)",
+            boxShadow: "0 0 15px 4px rgba(153, 50, 204, 0.6)",
+          }}
+          icon={<SchoolIcon />}
+        >
+          <h4 className="vertical-timeline-element-subtitle mt-2">Sophomore</h4>
+          <ul className="mt-3">
+            <li>
+              Got an internship at<a href="https://miranapm.com/" target="_blank">MiranaPM</a>softwares.
+            </li>
+
+            <li>
+              Learned Node <FaNodeJs fontSize={"22px"}></FaNodeJs>, ExpressJS, and
+              databases.
+            </li>
+
+           <li>
+              Cumulative GPA: 3.93.
             </li>
           </ul>
         </VerticalTimelineElement>
