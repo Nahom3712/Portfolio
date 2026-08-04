@@ -23,7 +23,7 @@ const Home = () => {
   }
 
   const buttonVariant = {
-    hidden: {opacity: 0, boxShadow: "0px 0px 0px aliceblue"},
+    hidden: {opacity: 0, boxShadow: "0px 0px 0.1px aliceblue"},
     show: {opacity: 1, transition:{duration: 2, delay: 2.5}}
   }
 
